@@ -56,7 +56,7 @@ const introdata = {
         second: "I build robots",
         third: "I take photos",
     },
-    description: "I’m a robotics engineer with a passion for creating innovative solutions to real-world problems. I’m currently working as a research engineer at the <a href='https://www.northeastern.edu/kostas/'>Kostas Research Institute</a> at Northeastern."
+    description: "I’m a robotics engineer with a passion for creating innovative solutions to real-world problems. I’m currently working as an autonomy engineer at <a href='https://www.havocai.com/'>HavocAI</a>."
 };
 
 const dataabout = {
@@ -66,9 +66,14 @@ const dataabout = {
 };
 const worktimeline = [
     {
+        jobtitle: "Autonomy Engineer",
+        where: "<a href='https://www.havocai.com/'>HavocAI</a>",
+        date: "Oct 2025 - Present",
+    },
+    {
         jobtitle: "Research Engineer",
         where: "<a href='https://www.northeastern.edu/kostas/'>Kostas Research Institute</a>",
-        date: "July 2024 - Present",
+        date: "July 2024 - Oct 2025",
     },
     {
         jobtitle: "Engineering Intern",
@@ -334,7 +339,7 @@ const photoportfolio = [
 ];
 
 const contactConfig = {
-    YOUR_EMAIL: "sdholmes@wpi.edu",
+    YOUR_EMAIL: "holmes.sam@northeastern.edu",
     YOUR_FONE: "(603) 793-4060",
     description: "Contact me with career opportunities or questions. ",
     YOUR_SERVICE_ID: "service_xqm0sco",
